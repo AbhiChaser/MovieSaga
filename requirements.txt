@@ -1,0 +1,14 @@
+
+mistralai
+python-dotenv
+langchain
+langchain-core
+langchain-community
+langchain-mistralai
+langgraph
+pydantic
+httpx
+requests
+pandas
+numpy
+streamlit
